@@ -6,15 +6,15 @@ const textoResultado = document.querySelector(".texto-resultado");
 
 const perguntas = [
     {
-        enunciado: "Assim que saiu da escola você se depara com uma nova tecnologia, um chat que consegue responder todas as dúvidas que uma pessoa pode ter, ele também gera imagens e áudios hiper-realistas. Qual o primeiro pensamento?",
+        enunciado: "Depois de chegar em casa, você percebe que precisa organizar sua rotina para conseguir estudar, descansar e ainda ter tempo para seus hobbies. O que você decide fazer?",
         alternativas: [
             {
-                texto: "Isso é assustador!",
-                afirmacao: "No início ficou com medo do que essa tecnologia pode fazer. "
+                texto: "Criar um planejamento com horários para cada atividade.",
+                afirmacao: "Percebeu que organizar seus horários ajudou a aproveitar melhor o tempo e passou a planejar sua rotina com mais frequência."
             },
             {
-                texto: "Isso é maravilhoso!",
-                afirmacao: "Quis saber como usar IA no seu dia a dia."
+                texto: "Continuar fazendo as atividades conforme elas forem aparecendo.",
+                afirmacao: "Preferiu manter uma rotina mais flexível e percebeu que consegue se adaptar melhor quando não precisa seguir horários definidos."
             }
         ]
     },
@@ -32,41 +32,41 @@ const perguntas = [
         ]
     },
     {
-        enunciado: "Após a elaboração do trabalho escrito, a professora realizou um debate entre a turma para entender como foi realizada a pesquisa e escrita. Nessa conversa também foi levantado um ponto muito importante: como a IA impacta o trabalho do futuro. Nesse debate, como você se posiciona?",
+        enunciado: "Na escola, sua professora anuncia que a turma poderá participar de um projeto sobre sustentabilidade. Cada aluno deverá apresentar uma ideia para ajudar o meio ambiente. Qual proposta você escolheria?",
         alternativas: [
             {
-                texto: "Defende a ideia de que a IA pode criar novas oportunidades de emprego e melhorar habilidades humanas.",
-                afirmacao: "Vem impulsionando a inovação na área de IA e luta para abrir novos caminhos profissionais com IA."
+                texto: "Criar uma campanha para reduzir o desperdício de água e energia na escola.",
+                afirmacao: "Percebeu que pequenas mudanças de comportamento podem contribuir para preservar os recursos naturais."
             },
             {
-                texto: "Me preocupo com as pessoas que perderão seus empregos para máquinas e defendem a importância de proteger os trabalhadores.",
-                afirmacao: "Sua preocupação com as pessoas motivou a criar um grupo de estudos entre trabalhadores para discutir meios de utilização de IA de forma ética."
+                texto: "Criar um projeto de reciclagem para incentivar a separação correta dos resíduos.",
+                afirmacao: "Descobriu novas formas de reaproveitar materiais e passou a incentivar outras pessoas a praticarem a reciclagem."
             }
         ]
     },
     {
-        enunciado: "Ao final da discussão, você precisou criar uma imagem no computador que representasse o que pensa sobre IA. E agora?",
+        enunciado: "Durante uma atividade em grupo, vocês precisam resolver um problema difícil e cada integrante apresenta uma opinião diferente. Como você age?",
         alternativas: [
             {
-                texto: "Criar uma imagem utilizando uma plataforma de design como o Paint.",
-                afirmacao: "Notou também que muitas pessoas não sabem ainda utilizar as ferramentas tradicionais e decidiu compartilhar seus conhecimentos de design utilizando ferramentas de pintura digital para iniciantes."
+                texto: "Escuta todas as ideias e tenta encontrar uma solução que combine as melhores sugestões.",
+                afirmacao: "Percebeu que ouvir diferentes pontos de vista pode ajudar o grupo a encontrar soluções melhores."
             },
             {
-                texto: "Criar uma imagem utilizando um gerador de imagem de IA.",
-                afirmacao: "Acelerou o processo de criação de trabalhos utilizando geradores de imagem e agora consegue ensinar pessoas que sentem dificuldades em desenhar manualmente como utilizar também!"
+                texto: "Defende sua própria ideia e tenta convencer os outros integrantes de que ela é a melhor.",
+                afirmacao: "Aprendeu a defender suas opiniões com argumentos e passou a prestar mais atenção na forma como apresenta suas ideias."
             }
         ]
     },
     {
-        enunciado: "Você tem um trabalho em grupo de biologia para entregar na semana seguinte, o andamento do trabalho está um pouco atrasado e uma pessoa do seu grupo decidiu fazer com ajuda da IA. O problema é que o trabalho está totalmente igual ao do chat. O que você faz? ",
+        enunciado: "Nas férias, você descobre que existe um curso gratuito sobre um assunto que sempre teve curiosidade de aprender. O que você faz? ",
         alternativas: [
             {
-                texto: "Escrever comandos para o chat é uma forma de contribuir com o trabalho, por isso não é um problema utilizar o texto inteiro.",
-                afirmacao: "Infelizmente passou a utilizar a IA para fazer todas suas tarefas e agora se sente dependente da IA para tudo."
+                texto: "Se inscreve no curso e começa a estudar o novo assunto.",
+                afirmacao: "Descobriu que aprender algo novo pode ser uma experiência divertida e passou a procurar outros conteúdos para desenvolver seus conhecimentos."
             },
             {
-                texto: "O chat pode ser uma tecnologia muito avançada, mas é preciso manter a atenção pois toda máquina erra, por isso revisar o trabalho e contribuir com as perspectivas pessoais é essencial.",
-                afirmacao: "Percebeu que toda IA reproduz orientações baseadas na empresa que programou e muito do que o chat escrevia não refletia o que pensava e por isso sabe que os textos gerados pela IA devem servir como auxílio e não resultado final. "
+                texto: "Prefere aproveitar o tempo livre para descansar e fazer atividades de que já gosta.",
+                afirmacao: "Percebeu que momentos de descanso também são importantes e passou a equilibrar melhor aprendizado e lazer."
             }
         ]
     },
